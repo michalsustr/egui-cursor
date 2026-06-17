@@ -27,8 +27,10 @@ If you know how to do this well, please let me know in the issues.
 
 ## Contributions welcome
 
-Contributions are welcome, especially for adding new cursor themes and improving
-cursor resolution/quality across themes.
+Contributions are welcome, especially for:
+- adding new cursor themes,
+- improving cursor resolution/quality across themes,
+- support for animated cursors.
 
 ## Themes
 

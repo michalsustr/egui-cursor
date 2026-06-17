@@ -1,12 +1,34 @@
 [package]
-name = "egui_drag_square"
+name = "egui-cursor"
 version = "0.1.0"
 edition = "2021"
+authors = ["Michal Sustr"]
+description = "Custom themed cursor rendering for egui/eframe apps"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/michalsustr/egui-cursor"
+homepage = "https://github.com/michalsustr/egui-cursor"
+documentation = "https://docs.rs/egui-cursor"
+keywords = ["egui", "eframe", "cursor", "ui", "graphics"]
+categories = ["gui", "rendering"]
+exclude = [".github/*", "dist/*"]
+
+[features]
+default = []
+cursor-theme-all = ["cursor-theme-openzone", "cursor-theme-aosp"]
+cursor-theme-openzone = []
+cursor-theme-aosp = []
+
+[[example]]
+name = "demo"
+path = "examples/demo.rs"
+required-features = ["cursor-theme-all"]
 
 [dependencies]
 eframe = "0.33"
+xcursor = "0.3.10"
 
-[target.'cfg(target_arch = "wasm32")'.dependencies]
+[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
 wasm-bindgen = "0.2"
 wasm-bindgen-futures = "0.4"
 web-sys = { version = "0.3", features = ["Window", "Document", "HtmlCanvasElement"] }

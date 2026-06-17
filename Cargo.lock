@@ -832,6 +832,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "egui-cursor"
+version = "0.1.0"
+dependencies = [
+ "eframe",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+ "xcursor",
+]
+
+[[package]]
 name = "egui-wgpu"
 version = "0.33.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -871,16 +882,6 @@ dependencies = [
  "web-time",
  "webbrowser",
  "winit",
-]
-
-[[package]]
-name = "egui_drag_square"
-version = "0.1.0"
-dependencies = [
- "eframe",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
 ]
 
 [[package]]

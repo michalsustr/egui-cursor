@@ -6,11 +6,11 @@ Inspired by https://x.com/rsms/status/2067139891264409851
 
 ## Video
 
-[Demo on Linux](demo.mp4)
+![Demo on Linux](demo.mp4)
 
 If you stop at some frames, you can see the cursor and box positions do not align:
 
-[Frame crop](frame.png)
+![Frame crop](frame.png)
 
 Next are instructions for replication.
 

@@ -92,7 +92,7 @@ bash ./download_all_assets.sh
 ### Native
 
 ```bash
-cargo run --example demo --features cursor-theme-all --release
+cargo run --bin demo --features cursor-theme-all --release
 ```
 
 ### Web (WASM)

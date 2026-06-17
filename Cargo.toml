@@ -19,7 +19,7 @@ cursor-theme-all = ["cursor-theme-openzone", "cursor-theme-aosp"]
 cursor-theme-openzone = []
 cursor-theme-aosp = []
 
-[[example]]
+[[bin]]
 name = "demo"
 path = "examples/demo.rs"
 required-features = ["cursor-theme-all"]
@@ -28,7 +28,7 @@ required-features = ["cursor-theme-all"]
 eframe = "0.33"
 xcursor = "0.3.10"
 
-[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+[target.'cfg(target_arch = "wasm32")'.dependencies]
 wasm-bindgen = "0.2"
 wasm-bindgen-futures = "0.4"
 web-sys = { version = "0.3", features = ["Window", "Document", "HtmlCanvasElement"] }

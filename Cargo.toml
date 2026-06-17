@@ -1,0 +1,12 @@
+[package]
+name = "egui_drag_square"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.33"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = ["Window", "Document", "HtmlCanvasElement"] }

@@ -1,0 +1,43 @@
+# Rust build artifacts
+/target/
+**/target/
+
+# Cargo lock (optional for libraries)
+# Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# maturin
+*.whl
+venv*
+*npy
+*bin
+*gz
+*-ubyte
+
+.rustup
+.cargo
+results/
+third_party/
+
+
+*.jsonl
+*.nsys-rep
+*.sqlite
+*.qdstrm
